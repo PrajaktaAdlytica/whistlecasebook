@@ -1,0 +1,145 @@
+{
+  "simulation_label": "DEMO · SIMULATED DATA",
+  "records": [
+    {
+      "schema_version": "1.0",
+      "simulation_label": "DEMO · SIMULATED DATA",
+      "competition": "Alder Cup",
+      "topic": "Touchline decisions",
+      "rule_editions": [
+        {
+          "reference": "AC-TL",
+          "revision": 1,
+          "effective_from": "2026-02-01",
+          "effective_to": "2026-08-31",
+          "source_title": "Alder Cup workshop protocol",
+          "fictional": true
+        },
+        {
+          "reference": "AC-TL",
+          "revision": 2,
+          "effective_from": "2026-09-01",
+          "effective_to": null,
+          "source_title": "Alder Cup workshop protocol",
+          "fictional": true
+        }
+      ],
+      "suggested_rule": "AC-TL Rev 2",
+      "reviewer": {
+        "name": "Inez Vale",
+        "role": "Instructor"
+      },
+      "case_id": "WC-017",
+      "fixture": "Reedbank v Moss Vale",
+      "fixture_date": "2026-10-12",
+      "match_clock": "64:18",
+      "sources": [
+        {
+          "source_id": "NS-017-A",
+          "camera": "North Stand",
+          "source_date": "2026-10-12",
+          "local_time": "00:16.000",
+          "rights_ref": "DEMO-R17",
+          "permitted_use": "Simulated workshop review and sample record",
+          "description": "Oblique view suggests the ball crossed."
+        },
+        {
+          "source_id": "TL-017-B",
+          "camera": "Touchline",
+          "source_date": "2026-10-12",
+          "local_time": "00:13.600",
+          "rights_ref": "DEMO-R17",
+          "permitted_use": "Simulated workshop review and sample record",
+          "description": "The ball overlaps the outer edge at the reference instant."
+        }
+      ],
+      "pairing": {
+        "anchor_action": "Ball passes over the middle of the painted touchline during its outward sweep",
+        "match_anchor": "64:16",
+        "source_a_anchor": "00:14.000",
+        "source_b_anchor": "00:11.600"
+      },
+      "suggestion": "Inspect the matched line view and check Rev 2 against the fixture date.",
+      "uncertainty": "Wide view alone is inconclusive.",
+      "selected_edition": "AC-TL Rev 2",
+      "status": "approved_for_clinic",
+      "unresolved_gap": null,
+      "next_action": "Present the exercise and reveal the note after the learner responds.",
+      "approved_rationale": "In play in this fictional exercise. At 64:18 the line view shows part of the ball over the outer edge. The wide view alone leaves this unclear.",
+      "reviewed_at": "2026-10-22T10:04:00Z",
+      "history": [
+        {
+          "at": "2026-10-22T10:00:00Z",
+          "action": "Pair and edition suggested"
+        },
+        {
+          "at": "2026-10-22T10:04:00Z",
+          "action": "Inez Vale approved Rev 2 and teaching note"
+        }
+      ],
+      "export_status": "approved_example_exported",
+      "exported_at": "2026-10-22T10:05:00Z"
+    },
+    {
+      "schema_version": "1.0",
+      "simulation_label": "DEMO · SIMULATED DATA",
+      "competition": "Alder Cup",
+      "topic": "Touchline decisions",
+      "rule_editions": [
+        {
+          "reference": "AC-TL",
+          "revision": 1,
+          "effective_from": "2026-02-01",
+          "effective_to": "2026-08-31",
+          "source_title": "Alder Cup workshop protocol",
+          "fictional": true
+        },
+        {
+          "reference": "AC-TL",
+          "revision": 2,
+          "effective_from": "2026-09-01",
+          "effective_to": null,
+          "source_title": "Alder Cup workshop protocol",
+          "fictional": true
+        }
+      ],
+      "suggested_rule": "AC-TL Rev 2",
+      "reviewer": {
+        "name": "Inez Vale",
+        "role": "Instructor"
+      },
+      "case_id": "WC-018",
+      "fixture": "Oriel Green v Stonecross",
+      "fixture_date": "2026-10-19",
+      "match_clock": "31:42",
+      "sources": [
+        {
+          "source_id": "NS-018-A",
+          "camera": "North Stand",
+          "source_date": "2026-10-19",
+          "local_time": null,
+          "rights_ref": "DEMO-R18",
+          "permitted_use": "Simulated workshop review and sample record",
+          "description": "A player occludes the outer edge."
+        }
+      ],
+      "pairing": null,
+      "suggestion": "Request the licensed line view.",
+      "uncertainty": "Single view with occlusion.",
+      "selected_edition": null,
+      "status": "open_missing_angle",
+      "unresolved_gap": "Touchline B and its permission have not been received.",
+      "next_action": "Rowan Mere to obtain a permitted line view.",
+      "approved_rationale": null,
+      "reviewed_at": null,
+      "history": [
+        {
+          "at": "2026-10-22T11:00:00Z",
+          "action": "Inez Vale left the case open and recorded a request for Touchline B."
+        }
+      ],
+      "export_status": "unresolved_example_exported",
+      "exported_at": "2026-10-22T11:01:00Z"
+    }
+  ]
+}

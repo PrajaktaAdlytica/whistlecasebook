@@ -1,0 +1,34 @@
+.companylock {
+  --crest-width: 49px;
+  --name-width: clamp(145px, 12vw, 180px);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.companylock::before, .companylock::after {
+  content: "";
+  display: block;
+  background: currentColor;
+  -webkit-mask: var(--art) center / contain no-repeat;
+  mask: var(--art) center / contain no-repeat;
+}
+.companylock::before {
+  --art: url(engraved-seal-ink.svg);
+  width: var(--crest-width);
+  aspect-ratio: 285 / 328;
+}
+.companylock::after {
+  --art: url(wordmark-ink.svg);
+  width: var(--name-width);
+  aspect-ratio: 445 / 56;
+}
+.footsign .companylock {
+  --crest-width: 65px;
+  --name-width: clamp(138px, 12vw, 172px);
+  color: #ebdbb8;
+}
+@media (max-width: 680px) {
+  .companylock { --crest-width: 44px; --name-width: clamp(130px, 36vw, 159px); gap: 8px; }
+  .footsign .companylock { --crest-width: 61px; --name-width: 166px; }
+}
+.lesson .sheetmark{width:22px;height:26px;background:#546249;mask:url(compact-seal-ink.svg) center/contain no-repeat}.monitorbar>strong:before{content:"";display:inline-block;width:19px;height:22px;vertical-align:middle;background:currentColor;margin-right:7px;mask:url(compact-seal-ink.svg) center/contain no-repeat}.passbottom:before{content:"";width:40px;height:47px;background:#e5d29b;mask:url(engraved-seal-ink.svg) center/contain no-repeat}.archive .volumeplate:after{content:"";position:absolute;top:7%;right:7%;width:9%;aspect-ratio:285/328;background:#dfc88b;mask:url(engraved-seal-ink.svg) center/contain no-repeat}

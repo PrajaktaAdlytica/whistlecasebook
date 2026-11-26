@@ -1,0 +1,84 @@
+/* Monochrome action glyphs inherit the control’s text color. */
+:root{
+ --glyph-play:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22m7%204%2012%208-12%208z%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-pause:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22M8%205v14M16%205v14%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-previous:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22M5%205v14m14-14L8%2012l11%207z%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-next:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22M19%205v14M5%205l11%207-11%207z%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-book:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22M3%205c4-1%206%200%209%202%203-2%205-3%209-2v14c-4-1-6%200-9%202-3-2-5-3-9-2zM12%207v14%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-camera:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20x%3D%222.5%22%20y%3D%226%22%20width%3D%2213%22%20height%3D%2212%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22m16%2010%205-3v10l-5-3%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-split:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20x%3D%222.5%22%20y%3D%225%22%20width%3D%2219%22%20height%3D%2214%22%20rx%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M12%205v14%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-file:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22M5%203h9l5%205v13H5zM14%203v6h5M8%2013h8m-8%204h6%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-pen:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22m5%2016-1%205%205-1L20%209l-4-4zM13%208l4%204%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-calendar:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20x%3D%223%22%20y%3D%225%22%20width%3D%2218%22%20height%3D%2216%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M7%203v5m10-5v5M3%2011h18m-13%205h3%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-check:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22m4%2012%205%205L20%206%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-bookmark:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22M6%203h12v18l-6-4-6%204z%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-download:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22M12%203v12m-5-5%205%205%205-5M4%2016v5h16v-5%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-key:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Ccircle%20cx%3D%228%22%20cy%3D%2210%22%20r%3D%224%22%2F%3E%3Cpath%20d%3D%22m11%2013%208%208%202-2m-6-2%202-2%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-forward:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22M4%2012h15m-6-6%206%206-6%206%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-reset:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22M4%2010a8%208%200%201%201%201%208M4%204v6h6%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-menu:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22M3%206h18M3%2012h18M3%2018h18%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-close:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22m5%205%2014%2014M19%205%205%2019%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-map:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22m2%205%207-2%206%203%207-2v15l-7%202-6-3-7%202zM9%203v15M15%206v15%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-index:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20x%3D%224%22%20y%3D%223%22%20width%3D%2216%22%20height%3D%2218%22%20rx%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M8%203v18m3-12h6m-6%204h5%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-request:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22M4%204h16v13H9l-5%204zM8%209h8m-8%204h5%22%2F%3E%3C%2Fsvg%3E");
+ --glyph-save:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.7%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%22M4%203h13l3%203v15H4zM8%203v6h8V3M8%2021v-8h8v8%22%2F%3E%3C%2Fsvg%3E");
+}
+.btn,.navbtn{--action-icon:var(--glyph-forward)}
+.btn[href^="#/case/"],a.btn[href^="#/clinic/"],#opennote,#shownote,.lessonend a[href^="#/case/"]{--action-icon:var(--glyph-book)}
+.btn[href="#/cases"],#browseregister,.lessonend a[href="#/cases"]{--action-icon:var(--glyph-index)}
+.btn[href^="#/pilot"],.navbtn{--action-icon:var(--glyph-calendar)}
+.btn[href^="#/request-demo"],#requestsource{--action-icon:var(--glyph-request)}
+.filmopen,#play{--action-icon:var(--glyph-play)}
+#play[data-playing="true"],.pausefield{--action-icon:var(--glyph-pause)}
+.pausefield[aria-pressed=true]{--action-icon:var(--glyph-play)}
+#prev{--action-icon:var(--glyph-previous)}
+#next{--action-icon:var(--glyph-next)}
+[data-caseangle="pair"]{--action-icon:var(--glyph-split)}
+[data-caseangle="a"],[data-caseangle="b"]{--action-icon:var(--glyph-camera)}
+#bookmark{--action-icon:var(--glyph-bookmark)}
+#export{--action-icon:var(--glyph-download)}
+#reset,#reopen{--action-icon:var(--glyph-reset)}
+#answer button,#readeranswer button,#reviewform button[value="approve"]{--action-icon:var(--glyph-check)}
+#reviewform button[value="open"]{--action-icon:var(--glyph-pen)}
+#feedback button{--action-icon:var(--glyph-save)}
+.navsignin,#passform button{--action-icon:var(--glyph-key)}
+#menu{--action-icon:var(--glyph-menu)}
+#menu[aria-expanded=true],#closefilm{--action-icon:var(--glyph-close)}
+.cammap summary{--action-icon:var(--glyph-map)}
+.crumb[href^="#/case/"]{--action-icon:var(--glyph-file)}
+:is(.cammap summary,.crumb[href^="#/case/"],.btn,.navbtn,.btn[href^="#/case/"],a.btn[href^="#/clinic/"],#opennote,#shownote,.lessonend a[href^="#/case/"],.btn[href="#/cases"],#browseregister,.lessonend a[href="#/cases"],.btn[href^="#/pilot"],.navbtn,.btn[href^="#/request-demo"],#requestsource,.filmopen,#play,#play[data-playing="true"],.pausefield,.pausefield[aria-pressed=true],#prev,#next,[data-caseangle="pair"],[data-caseangle="a"],[data-caseangle="b"],#bookmark,#export,#reset,#reopen,#answer button,#readeranswer button,#reviewform button[value="approve"],#reviewform button[value="open"],#feedback button,.navsignin,#passform button,#menu,#menu[aria-expanded=true],#closefilm)::before{content:"";display:inline-block;flex:0 0 auto;width:1.08em;height:1.08em;background:currentColor;-webkit-mask:var(--action-icon) center/contain no-repeat;mask:var(--action-icon) center/contain no-repeat;vertical-align:-.15em;margin-inline-end:.46em;pointer-events:none}
+:root{--bar-height:72px;scroll-padding-top:calc(var(--bar-height) + 10px)}
+body>header{position:sticky;top:0;z-index:35;background:#f3f3e9;transition:box-shadow .23s,background-color .23s}
+body[data-route=home]>header{position:fixed;top:0;right:0;left:0;z-index:35}
+body>header.pastcover{box-shadow:0 2px 18px #0d201b21}
+body[data-route=home]>header.pastcover{background:#0d241ff7;box-shadow:0 3px 18px #03141145}
+body .skip{z-index:75}
+.storyconsole{top:max(calc(var(--bar-height) + 6px),12vh)}
+.navtrigger,.navdirect,.navsignin{white-space:nowrap}
+.navbtn:before,.btn:before{align-self:center}
+body .navsignin::before{width:1em;height:1em}
+@media(max-width:860px){#nav{max-height:calc(100dvh - var(--bar-height));overscroll-behavior:contain}.navsignin:before{vertical-align:-.12em}}
+@media(max-width:760px){.storyconsole{top:var(--bar-height)}}
+@media(max-width:680px){:root{--bar-height:62px}.casefile .transport{column-gap:5px}.casefile .transport button{padding-inline:8px}.casefile .cameratabs button{padding-inline:8px;font-size:13px}.cameratabs button:before{width:1em;height:1em;margin-inline-end:.32em}.cinemeta .pausefield{font-size:10px}.cinemeta .pausefield:before{display:none}}
+@media(max-width:365px){.casefile .cameratabs{gap:2px}.casefile .cameratabs button{padding-inline:6px}.casefile .transport button:before{display:none}}
+body>header{height:var(--bar-height)}
+@media(hover:none){:is(button:not(:disabled),.btn,.navbtn,.casecard,.offer,.chapterhandoff):active{filter:brightness(.91)}}
+
+/* Ink and gilt respond to the control while the printed page stays still. */
+@media (hover:hover) and (pointer:fine){
+ body :is(button:not(:disabled),a.btn,a.navbtn):hover{
+  box-shadow:inset 0 -2px currentColor;
+ }
+ body :is(.btn,.navbtn,#browseregister):hover{
+  background:#233f32;color:#fffbe9;border-color:#536c51;
+  box-shadow:inset 0 -2px #c9ac70;
+ }
+ body :is(.casecard,.offer,.chapterhandoff,.dropfeature,.dropgrid a):hover{
+  box-shadow:inset 4px 0 #ac8c50;
+ }
+ body :is(.casecard,.offer):hover img{transform:none;filter:none}
+}
+body :is(button,a):focus-visible{outline:3px solid #a86e2c;outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){
+ :is(.casecard,.offer,.chapterhandoff,.dropfeature,.dropgrid a,.btn,.navbtn){transition:background-color .16s,color .16s,box-shadow .16s,border-color .16s}
+}

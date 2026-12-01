@@ -1,7 +1,7 @@
 'use strict';
 const indexShelf={query:'',filter:'all',returnY:null};
 const filters=[['all','All cases'],['open','Open reviews'],['approved','Approved'],['marked','Bookmarked']];
-const caseDate=value=>new Intl.DateTimeFormat('en-GB',{day:'2-digit',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(value+'T00:00:00Z'));
+const caseDate=value=>new Intl.DateTimeFormat('pl-PL',{day:'2-digit',month:'2-digit',year:'numeric',timeZone:'UTC'}).format(new Date(value+'T00:00:00Z'));
 function matchRecords(filter,query){
  const search=query.trim().toLowerCase(),marked=read('wc.bookmarks',[]);
  return records.filter(r=>{

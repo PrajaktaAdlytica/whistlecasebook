@@ -1,0 +1,5 @@
+DirectoryIndex index.html
+RewriteEngine On
+RewriteRule (^|/)\. - [F]
+RewriteRule ^dist(?:/|$) - [L]
+RewriteRule ^(.*)$ dist/$1 [L]

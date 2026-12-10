@@ -99,9 +99,10 @@ function animate(){
   });
  },main);ScrollTrigger.refresh()
 }
-function render(scroll=true){cleanup();cleanup=()=>{};anim?.revert();const path=location.hash.replace(/^#\/?/,'').split('?')[0],parts=path.split('/'),[id,sub]=parts;lastView=path;const r=records.find(v=>v.case_id===sub);
+function render(scroll=true){cleanup();cleanup=()=>{};anim?.revert();const path=location.hash.replace(/^#\/?/,'').split('?')[0],parts=path.split('/'),[route,sub]=parts,id=route==='home'?'':route;lastView=path;const r=records.find(v=>v.case_id===sub);
  document.body.dataset.route=id||'home';
- if(id===''){main.innerHTML=home();bindPlayer();bindBroadcast()}
+ if(id===''){main.innerHTML=home()+casebookTeam.home;bindPlayer();bindBroadcast()}
+ else if(id==='team')main.innerHTML=casebookTeam.page;
  else if(id==='cases'){main.innerHTML=index();bindIndex();if(scroll)track('demo_start',{entry_surface:'case_index'})}
  else if(id==='case'){main.innerHTML=casepage(r);bindFile(r);bindCase(r);if(scroll)track('demo_start',{entry_surface:'case_record'})}
  else if(id==='clinic'){main.innerHTML=clinic(sub);bindClinic(sub)}
@@ -121,7 +122,14 @@ function render(scroll=true){cleanup();cleanup=()=>{};anim?.revert();const path=
  if(scroll)main.focus({preventScroll:true});
  main.querySelectorAll('[data-roleidx]').forEach(el=>el.onclick=()=>{main.querySelectorAll('[data-roleidx]').forEach(b=>b.setAttribute('aria-pressed',b===el));main.querySelector('#rolepanel').innerHTML=rolePanel(+el.dataset.roleidx)});
  main.querySelectorAll('.filmopen').forEach(b=>b.onclick=()=>{const dialog=document.querySelector('#film');dialog.showModal();dialog.querySelector('video').play().catch(()=>{})});animate()
- if(scroll){
+ const target=id==='team'&&sub?document.getElementById(sub):route==='home'&&sub==='team-section'?document.getElementById('meet-the-team'):null;
+ if(target){
+  requestAnimationFrame(()=>{
+   if(lastView!==path)return;
+   target.focus({preventScroll:true});
+   target.scrollIntoView({block:'start'});
+  });
+ }else if(scroll){
   const top=id==='cases'&&indexShelf.returnY!==null?indexShelf.returnY:0;
   if(id==='cases')indexShelf.returnY=null;
   function positionPage(){if(lastView!==path)return;smooth?.scrollTo(top,{immediate:true,force:true});window.scrollTo({top,behavior:'instant'})}
